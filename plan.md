@@ -1,0 +1,2 @@
+DevOps to metodyka łącząca rozwój oprogramowania z zarządzaniem infrastrukturą, której celem jest szybsze i bezpieczniejsze dostarczanie aplikacji dzięki współpracy zespołów oraz automatyzacji procesów.
+Po kursie chciał bym sprawnie posługiwać się rozwiązammi w DevOps takimi jak zarządzanie procesem wytwarzania oprogramowania oraz zmiana mindsetu podczas pisania programów.
